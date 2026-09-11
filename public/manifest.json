@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "MindLMS - Cognitive & Emotional Wellness Platform",
+  "short_name": "MindLMS",
+  "description": "Interactive cognitive LMS featuring visual aptitude quizzes, real-time facial mood detection, sound therapy, and 12 IQ logic games.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { 
   Minus, Square, X, Monitor, Shield, Volume2, 
   Sparkles, Camera, HeartPulse, Brain, Music, 
-  HelpCircle, CheckCircle, RefreshCw 
+  HelpCircle, CheckCircle, RefreshCw, Download
 } from 'lucide-react';
 import { ActiveTab, EmotionType } from '../types';
 
@@ -85,10 +85,11 @@ export const DesktopHeader: React.FC<DesktopHeaderProps> = ({
           <button 
             id="btn-desktop-exe-guide"
             onClick={onOpenExeInfo}
-            className="hover:text-white hover:bg-sky-700/50 px-2 py-0.5 rounded text-[11px] font-medium text-cyan-300 transition-colors flex items-center gap-1"
+            className="hover:text-white bg-sky-700/80 hover:bg-sky-600 px-2.5 py-0.5 rounded text-[11px] font-semibold text-cyan-100 transition-colors flex items-center gap-1.5 border border-sky-600 shadow-xs"
+            title="Download & Run on your PC"
           >
-            <Shield className="w-3 h-3" />
-            <span>PC EXE Info</span>
+            <Download className="w-3 h-3 text-cyan-300 animate-bounce" />
+            <span>Download & Run on PC</span>
           </button>
           
           {/* Windows-style controls */}

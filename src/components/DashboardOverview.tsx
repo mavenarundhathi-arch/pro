@@ -241,26 +241,32 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
       </div>
 
       {/* Wellness System Status & PC EXE Info Strip */}
-      <div className="bg-sky-50/70 rounded-3xl p-6 border border-sky-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div className="flex items-center space-x-3">
-          <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-sky-600 shadow-xs border border-sky-200">
-            <Monitor className="w-5 h-5" />
+      <div className="bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 rounded-3xl p-6 border border-sky-800/50 shadow-md text-white flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="flex items-center space-x-4">
+          <div className="w-12 h-12 rounded-2xl bg-sky-600/30 border border-sky-500/30 flex items-center justify-center text-cyan-300 shadow-inner shrink-0">
+            <Monitor className="w-6 h-6" />
           </div>
           <div>
-            <h5 className="text-xs font-bold text-slate-900">
-              PC Native Windows EXE & Offline Mode
-            </h5>
-            <p className="text-[11px] text-slate-500">
-              Running locally in high-performance Web Assembly/Vite engine. Facial AI & Web Audio run 100% on your device.
+            <div className="flex items-center gap-2">
+              <h5 className="text-sm font-bold text-sky-100">
+                Run MindLMS on Your PC (Windows / Mac)
+              </h5>
+              <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                100% Offline Capable
+              </span>
+            </div>
+            <p className="text-[11px] text-sky-300/80 mt-0.5">
+              Install in 1 click as a standalone desktop app, or run locally from the downloaded GitHub ZIP using <code>start-windows.bat</code>.
             </p>
           </div>
         </div>
 
         <button
           onClick={onOpenExeInfo}
-          className="px-4 py-2 rounded-xl bg-white hover:bg-sky-100/60 text-sky-700 text-xs font-bold border border-sky-200 transition-colors shrink-0"
+          className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-cyan-500 hover:from-sky-400 hover:to-cyan-400 text-slate-950 text-xs font-bold transition-all shadow-md shrink-0 flex items-center justify-center gap-2 cursor-pointer"
         >
-          PC Desktop EXE Guide
+          <Monitor className="w-4 h-4 text-slate-950" />
+          <span>Download &amp; Run on PC Guide</span>
         </button>
       </div>
     </div>
