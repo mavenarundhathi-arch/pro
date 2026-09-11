@@ -1,0 +1,6 @@
+{
+  "name": "MindLMS - Cognitive Learning & Wellness Platform",
+  "description": "Interactive cognitive LMS featuring visual aptitude quizzes, real-time facial mood detection, therapeutic frequency audio synthesizer, guided breathing, and 12 logic games.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
