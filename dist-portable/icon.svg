@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#grad)" />
+  <g transform="translate(64, 64) scale(0.75)" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Brain paths -->
+    <path d="M160 96 C110 96 80 130 80 180 C80 200 90 220 100 230 C80 250 70 280 70 320 C70 370 110 416 160 416 C180 416 200 406 216 394 C232 406 252 416 272 416 C322 416 362 370 362 320 C362 280 352 250 332 230 C342 220 352 200 352 180 C352 130 322 96 272 96 C252 96 232 106 216 120 C200 106 180 96 160 96 Z" />
+    <path d="M216 120 L216 394" />
+    <path d="M140 180 C170 180 180 210 216 210" />
+    <path d="M140 280 C170 280 180 250 216 250" />
+    <path d="M292 180 C262 180 252 210 216 210" />
+    <path d="M292 280 C262 280 252 250 216 250" />
+  </g>
+</svg>

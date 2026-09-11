@@ -6,20 +6,18 @@ MindLMS is a full-stack interactive cognitive platform built with React, Vite, T
 
 ## 🚀 How to Run MindLMS on Your Computer
 
-If you downloaded this project as a ZIP file from GitHub or AI Studio, follow these simple steps to run it on your computer:
+### ⭐ METHOD 1: 0-Setup Instant Launch (NO Node.js, NO Terminal Needed!)
 
-### ⚡ Quickest Way (Windows)
+We have bundled the entire MindLMS software into a self-contained portable package inside this folder:
 
-1. **Unzip the downloaded folder**:
-   - Right-click the `.zip` file and select **Extract All...** (do not run files inside the compressed preview).
-2. **Install Node.js** (if you don't already have it):
-   - Download the free, official installer from [https://nodejs.org](https://nodejs.org) (choose the **LTS** version).
-3. **Double-click `start-windows.bat`**:
-   - That's it! The script will automatically install dependencies, start the local server, and open `http://localhost:3000` in your web browser.
+1. **Right-click the downloaded `.zip` file** and choose **"Extract All..."**.
+2. Open the extracted folder.
+3. **Double-click `Launch-MindLMS-App.bat`** (or double-click `MindLMS-Standalone-App.html`).
+4. **Done!** MindLMS will immediately open and run smoothly on your PC without needing to install Node.js, without terminal commands, and without any errors!
 
 ---
 
-### 💻 Manual Command Line Instructions (Windows, Mac, Linux)
+### 💻 METHOD 2: Development Server (Node.js + Vite)
 
 If you prefer using the terminal/command prompt:
 

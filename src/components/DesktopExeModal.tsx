@@ -91,15 +91,39 @@ export const DesktopExeModal: React.FC<DesktopExeModalProps> = ({ isOpen, onClos
         {/* Scrollable Content */}
         <div className="p-6 overflow-y-auto space-y-4 text-xs text-slate-700">
           
-          {/* TAB 1: 1-Click Desktop App (PWA) */}
+          {/* TAB 1: 1-Click Desktop App (PWA & Single File) */}
           {activeTab === 'pwa' && (
             <div className="space-y-4 animate-in fade-in duration-150">
+              
+              {/* Direct Standalone File Download Card */}
+              <div className="bg-gradient-to-r from-sky-900 via-indigo-950 to-slate-900 text-white rounded-2xl p-5 border border-sky-700/60 shadow-lg space-y-3">
+                <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                  <div>
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 uppercase tracking-wide">
+                      Single Portable File • No Node.js Needed
+                    </span>
+                    <h4 className="font-bold text-sm text-white mt-1.5">Direct Standalone PC Software Download</h4>
+                    <p className="text-sky-200 text-[11px] leading-relaxed mt-0.5">
+                      Get the complete, self-contained MindLMS app as a single file. Double-click it anywhere on your PC to launch instantly — 100% offline!
+                    </p>
+                  </div>
+                  <a
+                    href="/MindLMS-Standalone-App.html"
+                    download="MindLMS-Standalone-App.html"
+                    className="w-full sm:w-auto shrink-0 px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-400 to-teal-400 hover:from-emerald-300 hover:to-teal-300 text-slate-950 font-extrabold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  >
+                    <Download className="w-4 h-4 text-slate-950" />
+                    <span>Download App File (770 KB)</span>
+                  </a>
+                </div>
+              </div>
+
               <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 flex items-start gap-3">
                 <div className="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
                   <ShieldCheck className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-emerald-950 text-sm">No Coding or Terminal Needed!</h4>
+                  <h4 className="font-bold text-emerald-950 text-sm">Or Install Directly from Browser</h4>
                   <p className="text-emerald-800 text-[11px] leading-relaxed mt-0.5">
                     You can install MindLMS directly to your PC as a standalone Windows app in 5 seconds. It runs in its own dedicated window without browser address bars and adds an icon to your desktop.
                   </p>
@@ -157,12 +181,27 @@ export const DesktopExeModal: React.FC<DesktopExeModalProps> = ({ isOpen, onClos
           {/* TAB 2: From Downloaded ZIP / GitHub */}
           {activeTab === 'source' && (
             <div className="space-y-4 animate-in fade-in duration-150">
+              {/* Zero Setup Hero inside folder */}
+              <div className="bg-emerald-50 border border-emerald-300 rounded-2xl p-4 space-y-2">
+                <div className="flex items-center gap-2">
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-600 text-white uppercase">
+                    Zero Setup Option
+                  </span>
+                  <h4 className="font-bold text-emerald-950 text-xs">
+                    Already extracted your downloaded ZIP folder?
+                  </h4>
+                </div>
+                <p className="text-emerald-900 text-[11px] leading-relaxed">
+                  Inside your extracted folder, simply double-click <strong><code>Launch-MindLMS-App.bat</code></strong> (or double-click <strong><code>MindLMS-Standalone-App.html</code></strong>). It will open and run immediately in your browser with <strong>NO Node.js and NO installation required</strong>!
+                </p>
+              </div>
+
               <div className="bg-sky-50 border border-sky-200 rounded-2xl p-4">
                 <h4 className="font-bold text-sky-950 text-xs uppercase tracking-wider">
-                  Why didn't the ZIP file open when clicked?
+                  Running the Full Developer Server (Node.js):
                 </h4>
                 <p className="text-slate-600 text-[11px] leading-relaxed mt-1">
-                  GitHub downloads contain the raw React source code. Modern browsers prevent running raw code files directly from File Explorer due to security rules (CORS). You just need to run it with <strong>Node.js</strong> using the steps below:
+                  If you want to run the live developer environment, follow these 3 steps:
                 </p>
               </div>
 
@@ -202,15 +241,14 @@ export const DesktopExeModal: React.FC<DesktopExeModalProps> = ({ isOpen, onClos
                 </div>
 
                 {/* Step 3 */}
-                <div className="flex items-start gap-3 p-3.5 bg-emerald-50 rounded-2xl border border-emerald-200">
-                  <span className="w-6 h-6 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center shrink-0 text-xs">3</span>
+                <div className="flex items-start gap-3 p-3.5 bg-sky-50 rounded-2xl border border-sky-200">
+                  <span className="w-6 h-6 rounded-full bg-sky-600 text-white font-bold flex items-center justify-center shrink-0 text-xs">3</span>
                   <div className="space-y-1.5 w-full">
-                    <h5 className="font-bold text-emerald-950 text-xs flex items-center gap-1.5">
-                      <span>Launch MindLMS with 1-Click:</span>
-                      <span className="text-[10px] px-2 py-0.5 rounded bg-emerald-200 text-emerald-900 font-bold">Recommended</span>
+                    <h5 className="font-bold text-sky-950 text-xs flex items-center gap-1.5">
+                      <span>Launch Dev Server:</span>
                     </h5>
-                    <p className="text-emerald-800 text-[11px] leading-relaxed">
-                      Inside your extracted folder, double-click the included <strong><code>start-windows.bat</code></strong> file! It will automatically install packages and launch the app in your browser at <code>http://localhost:3000</code>.
+                    <p className="text-sky-800 text-[11px] leading-relaxed">
+                      Inside your extracted folder, double-click the updated <strong><code>start-windows.bat</code></strong> file! It will automatically install packages and launch the app in your browser at <code>http://localhost:3000</code>.
                     </p>
                   </div>
                 </div>
